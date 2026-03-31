@@ -1,16 +1,22 @@
 ## Hi there 👋
 
-<!--
-**mahiisdead20/mahiisdead20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Mahi
 
-Here are some ideas to get you started:
+🎓 B.Tech Student | Computer Science  
+🏫 VIT Bhopal University  
+📅 1st Year  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+I am a passionate Computer Science student currently exploring the fundamentals of programming, problem-solving, and digital technologies. I am interested in building a strong foundation in coding and developing skills that will help me grow in the tech industry.
+
+---
+
+## 🎯 My Goals
+- Learn programming languages like Python and C++
+- Build real-world projects
+- Participate in coding competitions
+- Explore fields like AI, Machine Learning, and Finance
+- Develop a strong portfolio for future opportunities
+
